@@ -35,6 +35,7 @@ jobs:
       - uses: geode-sdk/build-geode-mod-docker@v1
         with:
           build-config: ${{ matrix.config.target == 'win' && 'RelWithDebInfo' || 'Release' }}
+          external-mods: ${{ github.workspace }}/cli-profile/geode/mods
           export-pdb: true
           target: ${{ matrix.config.target }}
           upload: true
