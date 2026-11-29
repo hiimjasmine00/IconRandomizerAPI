@@ -1,4 +1,7 @@
 # Icon Randomizer API Changelog
+## v3.0.1 (2026-11-28)
+- Ported to Geometry Dash v2.209 / Geode SDK v6.0.0
+
 ## v3.0.0 (2026-02-14)
 - Ported to Geometry Dash v2.208 / Geode SDK v5.0.0
 - Made RandomizeType and RandomizeAllType scoped enums and moved them to their own header

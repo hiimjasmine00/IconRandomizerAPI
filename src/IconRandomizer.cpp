@@ -4,7 +4,7 @@
 #include <Geode/loader/Mod.hpp>
 #include <Geode/utils/random.hpp>
 #define MORE_ICONS_EVENTS
-#include <hiimjustin000.more_icons/include/MoreIcons.hpp>
+#include <hiimjustin000.more_icons/MoreIcons.hpp>
 #include <IconRandomizer.hpp>
 
 using namespace geode::prelude;
