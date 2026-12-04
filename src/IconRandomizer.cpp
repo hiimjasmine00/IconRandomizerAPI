@@ -182,7 +182,7 @@ int IconRandomizer::randomize(RandomizeType type, bool dual) {
     auto iconType = toIconType(type);
     auto loadedIcons = more_icons::getIcons(iconType);
     auto vecSize = vec.size();
-    auto idx = random::generate(0uz, vecSize + (loadedIcons ? loadedIcons->size() : 0) - 1);
+    auto idx = random::generate(0uz, vecSize + (loadedIcons ? loadedIcons->size() : 0));
     auto num = idx < vecSize ? vec[idx] : idx - vecSize;
     auto glow = type == RandomizeType::Glow && std::ranges::contains(unlocked[UnlockType::Streak], 2) ? random::generate<bool>() : false;
     auto explode = type == RandomizeType::Explode ? random::generate<bool>() : false;

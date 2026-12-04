@@ -1,4 +1,7 @@
 # Icon Randomizer API Changelog
+## v3.0.2 (2026-12-04)
+- Fixed the randomize function not including the last icon in the list of icons to randomize (Reported by [kittenchilly](user:26951314))
+
 ## v3.0.1 (2026-11-28)
 - Ported to Geometry Dash v2.209 / Geode SDK v6.0.0
 
